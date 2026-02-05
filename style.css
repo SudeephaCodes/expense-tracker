@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: url("https://images.unsplash.com/photo-1526304640581-d334cdbbf45e")
+                no-repeat center center/cover;
+    min-height: 100vh;
+}
+
+/* Top Design */
+.top-design {
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Bottom Design */
+.bottom-design {
+    background: rgba(0, 0, 0, 0.7);
+    color: #ddd;
+    text-align: center;
+    padding: 15px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Home Page */
+.home-container {
+    background: rgba(255, 255, 255, 0.95);
+    width: 320px;
+    margin: 60px auto;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+button {
+    background: linear-gradient(to right, #43cea2, #185a9d);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* Add Expense Page */
+.form-container {
+    background: rgba(255, 255, 255, 0.95);
+    width: 300px;
+    margin: 80px auto;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 10px 0;
+}
+
+.secondary {
+    background: gray;
+    margin-left: 5px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 0;
+}
